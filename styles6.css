@@ -1,0 +1,229 @@
+#heading{
+    color: white;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+#banner{
+    border: solid 2px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom: 0px;
+    width: 100%;
+}
+.transparent_gradient {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    width: calc(100% - 4px);
+    height: 0.6vw;
+    background: linear-gradient(180deg, transparent 0, #060212 100%);
+}
+#main{
+    display: flex;
+    justify-content:left;
+    height: 100%;
+    border: solid 2px;
+    color: white;
+    border-top: 0px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+#Fc-cover{
+    width: 100%;
+    height: min(350px, 90vw);
+    padding-top: 10px;
+}
+#Fc-div{
+    margin-left: 5px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    width: calc(50% - 2.5px);
+    height: min(400px, 140vw);
+    border-radius: 10px;
+    border: solid 2px;
+    backdrop-filter: blur(5px);
+    color: white;
+}
+#Fc-text{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+#Fc-text a:link{
+    color: white;
+}
+#Fc-text a:visited{
+    color: white;
+}
+#Mp-cover{
+    width: 100%;
+    height: min(350px, 90vw);
+    padding-top: 10px;
+}
+#Mp-div{
+    backdrop-filter: blur(5px);
+    margin-right: 5px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    width: calc(50% - 2.5px);
+    height: min(400px, 140vw);
+    border-radius: 10px;
+    border: solid 2px;
+    color: white;
+}
+#Mp-text{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+#Mp-text a:link{
+    color: white;
+}
+#Mp-text a:visited{
+    color: white;
+}
+#backgroundCanvas{
+  top: 40%;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit:cover;
+  overflow: hidden;
+  z-index: -2;
+  background: radial-gradient(#100826,#060212);
+}
+#starsCanvas{
+  top: 40%;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit:cover;
+  overflow: hidden;
+  z-index: -1;
+  background-color: transparent;
+}
+#milkyWayCanvas{
+  top: 40%;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  object-fit:cover;
+  overflow: hidden;
+  z-index: -2;
+  filter: blur(0px);
+}
+body{
+    background-color: #060212;
+}
+
+#github{
+    z-index: 5;
+    border: solid 2px;
+    color: white;
+    border-radius: 10px;
+    position: absolute;
+    display: flex;
+    height: 10%;
+    width: 15%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(4px);
+    bottom: 10px;
+    left: 5px;
+}
+#gh-logo{
+    padding: 10%;
+    height: 90%;
+    width: 13%;
+}
+
+#gh-link{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#gh-link a:link{
+    color: white;
+}
+#gh-link a:visited{
+    color: white;
+}
+#slack{
+    z-index: 5;
+    border: solid 2px;
+    color: white;
+    border-radius: 10px;
+    position: absolute;
+    display: flex;
+    height: 10%;
+    width: 15%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(4px);
+    bottom: 10px;
+    left: calc(15% + 10px);
+}
+#s-logo{
+    padding: 10%;
+    height: 90%;
+    width: 13%;
+}
+
+#s-link{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#s-link a:link{
+    color: white;
+}
+#s-link a:visited{
+    color: white;
+}
+#stardance{
+    z-index: 5;
+    border: solid 2px;
+    color: white;
+    border-radius: 10px;
+    position: absolute;
+    display: flex;
+    height: 10%;
+    width: 15%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(4px);
+    bottom: 10px;
+    left: calc(30% + 15px);
+}
+#hc-logo{
+    padding: 10%;
+    height: 90%;
+    width: 13%;
+}
+
+#hc-link{
+    font-size: smaller;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#hc-link a:link{
+    color: white;
+}
+#hc-link a:visited{
+    color: white;
+}
+/* For screens 500px wide or smaller */
+@media all and (max-width: 500px) {
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
