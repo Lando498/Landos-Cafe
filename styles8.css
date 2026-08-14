@@ -88,6 +88,35 @@
 #Mp-text a:visited{
     color: white;
 }
+#P-cover{
+    width: 100%;
+    height: min(335px, 90vw);
+    padding-top: 10px;
+}
+#P-div{
+    backdrop-filter: blur(5px);
+    margin-right: 5px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    width: calc(50% - 2.5px);
+    height: min(400px, 140vw);
+    border-radius: 10px;
+    border: solid 2px;
+    color: white;
+}
+#P-text{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+#P-text a:link{
+    color: white;
+}
+#P-text a:visited{
+    color: white;
+}
 #backgroundCanvas{
   top: 40%;
   left: 0;
